@@ -1,6 +1,6 @@
 # Bemnet Kibret
 
-Full-stack engineer in Addis Ababa, Ethiopia (UTC+3). I work in TypeScript, React and Postgres, and I build AI agents that ask before they change anything.
+Full-stack engineer in Addis Ababa, Ethiopia (UTC+3). I work in TypeScript, React and Postgres, and I built an AI agent that asks before it changes stock or sales.
 
 ## Senselet
 
